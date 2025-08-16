@@ -1,0 +1,763 @@
+/* --- Universal Responsive Enhancements for All Sections --- */
+@media (max-width: 1024px) {
+    .about-content,
+    .projects-content,
+    .skills-content,
+    .contact-content,
+    .achievements-content,
+    .intro-content {
+        flex-direction: column !important;
+        display: flex !important;
+        gap: 24px !important;
+        max-width: 98vw !important;
+        align-items: stretch !important;
+    }
+    .intro-card, .project-card, .skill-card, .contact-card {
+        padding: 18px 8px !important;
+        min-width: 0 !important;
+        width: 100% !important;
+        max-width: 100vw !important;
+    }
+}
+
+@media (max-width: 900px) {
+    .about-content,
+    .projects-content,
+    .skills-content,
+    .contact-content,
+    .achievements-content,
+    .intro-content {
+        flex-direction: column !important;
+        gap: 18px !important;
+        max-width: 100vw !important;
+        align-items: stretch !important;
+    }
+    .intro-card, .project-card, .skill-card, .contact-card {
+        padding: 14px 4px !important;
+        min-width: 0 !important;
+        width: 100% !important;
+        max-width: 100vw !important;
+    }
+    .about-container, .projects-container, .skills-container, .contact-container, .achievements-container, .intro-container {
+        max-width: 100vw !important;
+        padding: 0 4vw !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-content,
+    .projects-content,
+    .skills-content,
+    .contact-content,
+    .achievements-content,
+    .intro-content {
+        flex-direction: column !important;
+        gap: 12px !important;
+        max-width: 100vw !important;
+        align-items: stretch !important;
+    }
+    .intro-card, .project-card, .skill-card, .contact-card {
+        padding: 10px 2px !important;
+        font-size: 0.95rem !important;
+        min-width: 0 !important;
+        width: 100% !important;
+        max-width: 100vw !important;
+    }
+    .about-container, .projects-container, .skills-container, .contact-container, .achievements-container, .intro-container {
+        max-width: 100vw !important;
+        padding: 0 2vw !important;
+    }
+    .achievement-card, .project-card, .skill-card {
+        min-width: 90vw !important;
+        max-width: 95vw !important;
+        margin: 0 auto !important;
+    }
+    .achievement-image-container, .project-image-container, .skill-image-container {
+        height: 140px !important;
+    }
+    .achievement-content h3, .project-content h3, .skill-content h3 {
+        font-size: 1.1rem !important;
+    }
+    .achievement-content p, .project-content p, .skill-content p {
+        font-size: 0.85rem !important;
+    }
+    .about-images,
+    .about-content > div:last-child,
+    .projects-images,
+    .skills-images {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 10px !important;
+        min-width: unset !important;
+        padding: 0 !important;
+    }
+    .about-images img,
+    .about-content > div:last-child img,
+    .projects-images img,
+    .skills-images img {
+        width: 120px !important;
+        height: 120px !important;
+        margin-top: 0 !important;
+    }
+    .contact-content {
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 12px !important;
+    }
+    .contact-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 10px 2px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-content,
+    .projects-content,
+    .skills-content,
+    .contact-content,
+    .achievements-content,
+    .intro-content {
+        flex-direction: column !important;
+        gap: 8px !important;
+        max-width: 100vw !important;
+        padding: 0 !important;
+        align-items: stretch !important;
+    }
+    .intro-card, .project-card, .skill-card, .contact-card {
+        padding: 6px 0 !important;
+        font-size: 0.9rem !important;
+        min-width: 0 !important;
+        width: 100% !important;
+        max-width: 100vw !important;
+    }
+    .about-container, .projects-container, .skills-container, .contact-container, .achievements-container, .intro-container {
+        max-width: 100vw !important;
+        padding: 0 1vw !important;
+    }
+    .achievement-card, .project-card, .skill-card {
+        min-width: 98vw !important;
+        max-width: 99vw !important;
+        margin: 0 auto !important;
+    }
+    .achievement-image-container, .project-image-container, .skill-image-container {
+        height: 90px !important;
+    }
+    .achievement-content h3, .project-content h3, .skill-content h3 {
+        font-size: 1rem !important;
+    }
+    .achievement-content p, .project-content p, .skill-content p {
+        font-size: 0.8rem !important;
+    }
+    .about-images img,
+    .about-content > div:last-child img,
+    .projects-images img,
+    .skills-images img {
+        width: 80px !important;
+        height: 80px !important;
+        margin-top: 0 !important;
+    }
+    .contact-content {
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 8px !important;
+    }
+    .contact-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 6px 0 !important;
+    }
+}
+/* --- Enhanced Responsive Design for All Main Sections --- */
+@media (max-width: 1024px) {
+    .about-content,
+    .projects-content,
+    .skills-content {
+        flex-direction: column !important;
+        display: flex !important;
+        gap: 24px !important;
+        max-width: 98vw !important;
+    }
+    .intro-card {
+        padding: 18px 8px !important;
+    }
+}
+
+@media (max-width: 900px) {
+    .about-content,
+    .projects-content,
+    .skills-content {
+        flex-direction: column !important;
+        gap: 18px !important;
+        max-width: 100vw !important;
+    }
+    .intro-card {
+        padding: 14px 4px !important;
+    }
+    .about-container {
+        max-width: 100vw !important;
+        padding: 0 4vw !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-content,
+    .projects-content,
+    .skills-content {
+        flex-direction: column !important;
+        gap: 12px !important;
+        max-width: 100vw !important;
+    }
+    .intro-card {
+        padding: 10px 2px !important;
+        font-size: 0.95rem !important;
+    }
+    .about-container {
+        max-width: 100vw !important;
+        padding: 0 2vw !important;
+    }
+    .achievement-card {
+        min-width: 90vw !important;
+        max-width: 95vw !important;
+        margin: 0 auto !important;
+    }
+    .achievement-image-container {
+        height: 140px !important;
+    }
+    .achievement-content h3 {
+        font-size: 1.1rem !important;
+    }
+    .achievement-content p {
+        font-size: 0.85rem !important;
+    }
+    .about-images,
+    .about-content > div:last-child {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 10px !important;
+        min-width: unset !important;
+        padding: 0 !important;
+    }
+    .about-images img,
+    .about-content > div:last-child img {
+        width: 120px !important;
+        height: 120px !important;
+        margin-top: 0 !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-content,
+    .projects-content,
+    .skills-content {
+        flex-direction: column !important;
+        gap: 8px !important;
+        max-width: 100vw !important;
+        padding: 0 !important;
+    }
+    .intro-card {
+        padding: 6px 0 !important;
+        font-size: 0.9rem !important;
+    }
+    .about-container {
+        max-width: 100vw !important;
+        padding: 0 1vw !important;
+    }
+    .achievement-card {
+        min-width: 98vw !important;
+        max-width: 99vw !important;
+        margin: 0 auto !important;
+    }
+    .achievement-image-container {
+        height: 90px !important;
+    }
+    .achievement-content h3 {
+        font-size: 1rem !important;
+    }
+    .achievement-content p {
+        font-size: 0.8rem !important;
+    }
+    .about-images img,
+    .about-content > div:last-child img {
+        width: 80px !important;
+        height: 80px !important;
+        margin-top: 0 !important;
+    }
+}
+body {   
+    font-family: 'Playfair Display', serif;  
+    margin: 0;  
+    padding: 0;  
+    background-color: #0a0835; 
+    color: #eee6e6;  
+    text-decoration: none;  
+}  
+
+header {  
+    background: #0a0835;  
+    color: #eee6e6;  
+    padding: 0;  
+    margin-top: 5px; /* Reduced from 20px to minimize distance from top */
+}  
+
+.header-container {
+    display: flex;
+    justify-content: space-between; /* Back to horizontal layout */
+    align-items: center;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 30px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Welcome title styling */
+.welcome-title {
+    /* Option 1: Playfair Display - Elegant serif font (current) */
+    font-family: 'Playfair Display', serif;
+    
+    /* Option 2: Great Vibes - Beautiful cursive script */
+    /* font-family: 'Great Vibes', cursive; */
+    
+    /* Option 3: Dancing Script - Modern handwritten style */
+    /* font-family: 'Dancing Script', cursive; */
+    
+    /* Option 4: Pacifico - Fun and friendly */
+    /* font-family: 'Pacifico', cursive; */
+    
+    /* Option 5: Lobster - Bold and modern */
+    /* font-family: 'Lobster', cursive; */
+    
+    font-size: 5rem; /* Increased from 4.5rem for better impact */
+    font-weight: 900; /* Increased weight for more presence */
+    color: #fff;
+    letter-spacing: 4px; /* Increased spacing for elegance */
+    transform: rotate(-1deg); /* Reduced rotation for subtlety */
+    transition: all 0.3s ease;
+    margin: 0;
+    padding: 20px 0; /* Add some vertical padding */
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); /* Subtle shadow for depth */
+}
+
+.welcome-title:hover {
+    transform: rotate(0deg) scale(1.02); /* Reduced scale for subtlety */
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+header nav {
+    margin-top: 0; /* Remove the top margin since we're back to horizontal */
+}
+
+header nav ul {
+    list-style-type: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul li {
+    margin-left: 15px;
+}
+
+header nav button {
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 18px !important; /* Increased from 16px for better readability */
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 600 !important; /* Added medium weight for better presence */
+    padding: 8px 15px; /* Increased padding for better button size */
+    transition: color 0.3s;
+}
+
+header nav button:hover {
+    color: #4CAF50;
+}
+
+/* main style*/
+main {  
+    padding: 0; 
+}  
+
+#intro {  
+    background-color: #0a0835;  
+    display: flex;  
+    align-items: flex-start;  
+    flex-wrap: wrap;  
+    margin: 10px 0;  
+    overflow: hidden;
+}  
+
+.photo {  
+    margin-left: 50px;
+    animation: slide-in-right 1s ease-out forwards;
+}  
+
+.photo img {  
+    width: 400px;
+    height: auto;  
+    border-radius: 8px;
+}  
+
+.description {  
+    margin-top: 100px;  
+    max-width: 800px;
+    padding: 20px;  
+    animation: slide-in-left 1s ease-out forwards;
+}  
+
+.description h2 {   
+    padding-left: 20%;   
+    margin: 0;
+    font-size: 65px !important; /* Increased from 60px for better impact */
+    font-weight: 900 !important; /* Increased to match welcome title weight */
+    font-family: 'Playfair Display', serif !important;
+    color: #eee6e6;  
+    letter-spacing: 2px !important; /* Added letter spacing for elegance */
+}  
+
+.description p {  
+    padding-left: 20%;
+    margin: 50px;
+    font-size: 65px !important; /* Increased from 60px for consistency */
+    font-weight: 700 !important; /* Added weight for better readability */
+    font-family: 'Playfair Display', serif !important;
+    color: #eee6e6;
+    letter-spacing: 1px !important; /* Added letter spacing for elegance */
+}
+
+.description p span {  
+    font-weight: bold;
+}  
+
+/* Common section styling for all sections */
+section {  
+    margin: 5px 0;  
+    background: #0a0835;  
+    padding: 20px;  
+    border-radius: 5px; 
+    border-top: 2px solid #0a0835;  
+    border-bottom: 2px solid #0a0835;   
+    text-decoration: none;
+}  
+
+/* Keyframes for slide animations */  
+@keyframes slide-in-right {  
+    0% {  
+        transform: translateX(100%);
+        opacity: 0;
+    }  
+    100% {  
+        transform: translateX(0);
+        opacity: 1;
+    }  
+}  
+
+@keyframes slide-in-left {  
+    0% {  
+        transform: translateX(-100%);
+        opacity: 0;
+    }  
+    100% {  
+        transform: translateX(0);
+        opacity: 1;
+    }  
+}  
+
+button {  
+    padding: 10px 15px;  
+    background: #171717;  
+    border: none;  
+    color: #fff;  
+    cursor: pointer;  
+}  
+
+button a {  
+    color: #fff;  
+    text-decoration: none;  
+} 
+
+/* About section styling */
+.about {
+    background: rgba(230, 234, 238, 0.2);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    padding: 20px;
+    width: 70%;
+    margin: 0 auto;
+    color: rgb(248, 245, 245);
+}
+
+#about h5 {  
+    margin-top: 0;  
+    font-size: 1.5rem;  
+}  
+
+#about p {  
+    font-size: 1.2rem;  
+    line-height: 1.5;  
+    margin-top: 10px;  
+}  
+
+#about h1 {  
+    font-family: 'Playfair Display', serif;  
+    font-size: 2.5rem;  
+    color: #fff;  
+    text-align: center;  
+    margin-bottom: 20px;  
+}  
+
+/* Card Styles (for projects or achievements) */  
+.card {  
+    background: rgba(85, 83, 83, 0.2);  
+    border-radius: 15px;  
+    backdrop-filter: blur(10px);  
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);  
+    width: 90%;  
+    margin: 20px auto;  
+    transition: all 0.3s;  
+    position: relative;  
+    overflow: hidden;  
+}  
+
+.card-body {  
+    background: transparent;  
+    padding: 20px;  
+}  
+
+.card:hover {  
+    box-shadow: 0 8px 40px rgba(255,255,255,0.7);  
+}  
+
+.shine {  
+    position: absolute;  
+    top: -50%;  
+    left: -50%;  
+}
+
+@keyframes shine {
+    0% {
+        transform: translateX(-100%) rotate(-30deg);
+    }
+    100% {
+        transform: translateX(100%) rotate(-30deg);
+    }
+}
+
+.read::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(234, 235, 244, 0.2);
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: 0;
+}
+
+.read:hover::after {
+    opacity: 1;
+}
+
+.read span {
+    position: relative;
+    z-index: 1;
+}
+
+.read:hover {
+    color: #e9eaf5;
+    transform: scale(1.05);
+    box-shadow: 0 4px 20px rgba(76, 82, 141, 0.5);
+}
+
+/* Navbar styles */
+#navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: top 0.3s;
+}
+
+/*project style*/
+
+/* Container for all cards */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Individual card styles */
+.card {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Image styles */
+.card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Overlay for pop-up text */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(10, 8, 53, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+/* Show overlay on hover */
+.card:hover .overlay {
+    opacity: 1;
+}
+
+/* Text inside overlay */
+.text {
+    color: #fff;
+    font-size: 1.2rem;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Gallery Thumbnails */
+.achievement-thumb {
+    width: 200px;
+    height: auto;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.achievement-thumb:hover {
+    transform: scale(1.05);
+}
+
+/* Modal Styles */
+.modal {
+    position: fixed;
+    z-index: 9999;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+/* Close Button */
+.close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close:hover {
+    color: #bbb;
+}
+
+/* Full Image in Modal */
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+    max-height: 80%;
+    margin-top: 20px;
+}
+
+footer {  
+    text-align: center;  
+    padding: 10px 0;  
+    background: #0a0835;  
+    color: #fff;  
+}  
+
+/* Optional: add hover effect to icons */
+.social-media a:hover {
+    color: #4CAF50;
+    transform: scale(1.2);
+    transition: all 0.3s ease;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+    
+    .welcome-title {
+        font-size: 3rem;
+        letter-spacing: 2px;
+        transform: rotate(-1deg);
+    }
+    
+    header nav ul {
+        margin-top: 15px;
+    }
+    
+    .description h2,
+    .description p {
+        font-size: 40px;
+        padding-left: 10%;
+    }
+    
+    .photo {
+        margin-left: 20px;
+    }
+    
+    .photo img {
+        width: 300px;
+    }
+    
+    .card {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .welcome-title {
+        font-size: 2.5rem;
+        letter-spacing: 1px;
+        transform: rotate(0deg);
+    }
+}
